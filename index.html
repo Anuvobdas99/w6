@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1728, initial-scale=1.0">
+<title>Booking Confirmation | NexCity</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= GLOBAL ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+body{
+  width:1728px;
+  margin:0 auto;
+  background:#f3f4f6;
+  color:#111;
+}
+
+/* ================= HEADER ================= */
+.header{
+  background:linear-gradient(135deg,#2f6fed,#1746a2);
+  padding:40px 120px 60px 120px;
+  border-bottom-left-radius:40px;
+  border-bottom-right-radius:40px;
+  color:#fff;
+}
+
+.header h1{
+  font-size:28px;
+}
+
+/* ================= CONFIRMATION SECTION ================= */
+.confirm-section{
+  margin:60px 120px;
+  background:#fff;
+  border-radius:30px;
+  padding:50px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.05);
+  text-align:center;
+}
+
+.success-icon{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.confirm-section h2{
+  font-size:24px;
+  color:#2f6fed;
+  margin-bottom:10px;
+}
+
+.confirm-section p{
+  font-size:14px;
+  color:#555;
+  margin-bottom:30px;
+}
+
+/* ================= TICKET CARD ================= */
+.ticket-card{
+  margin-top:30px;
+  background:#f9fafb;
+  padding:30px;
+  border-radius:20px;
+  text-align:left;
+}
+
+.ticket-card h3{
+  font-size:18px;
+  margin-bottom:15px;
+  color:#2f6fed;
+}
+
+.ticket-card p{
+  font-size:14px;
+  margin-bottom:8px;
+}
+
+/* ================= BUTTONS ================= */
+.button-group{
+  margin-top:40px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+.btn{
+  padding:14px 30px;
+  border-radius:25px;
+  border:none;
+  font-size:15px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.primary-btn{
+  background:#2f6fed;
+  color:#fff;
+}
+
+.primary-btn:hover{
+  background:#1746a2;
+}
+
+.secondary-btn{
+  background:#e5e7eb;
+}
+
+.secondary-btn:hover{
+  background:#d1d5db;
+}
+
+/* ================= BOTTOM NAV ================= */
+.bottom-nav{
+  position:fixed;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:1728px;
+  background:#fff;
+  padding:15px 120px;
+  display:flex;
+  justify-content:space-between;
+  box-shadow:0 -5px 15px rgba(0,0,0,0.05);
+}
+
+.nav-item{
+  font-size:14px;
+  color:#555;
+  cursor:pointer;
+}
+
+.nav-item.active{
+  color:#2f6fed;
+  font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>Booking Confirmation</h1>
+</div>
+
+<!-- CONFIRMATION SECTION -->
+<div class="confirm-section">
+
+  <div class="success-icon">✅</div>
+  <h2>Your Flight Has Been Booked!</h2>
+  <p>Thank you for booking with NexCity. Your ticket details are below.</p>
+
+  <!-- Ticket Info -->
+  <div class="ticket-card">
+    <h3>Flight Ticket</h3>
+    <p><strong>Airline:</strong> Biman Bangladesh</p>
+    <p><strong>Flight Number:</strong> BG 123</p>
+    <p><strong>Route:</strong> Dhaka → Chittagong</p>
+    <p><strong>Departure:</strong> 10:00 AM</p>
+    <p><strong>Arrival:</strong> 11:15 AM</p>
+    <p><strong>Passenger:</strong> John Doe</p>
+    <p><strong>Price Paid:</strong> $80</p>
+    <p><strong>Booking ID:</strong> NX4587321</p>
+  </div>
+
+  <!-- Buttons -->
+  <div class="button-group">
+    <button class="btn primary-btn">Download Ticket</button>
+    <button class="btn secondary-btn">Go to Home</button>
+  </div>
+
+</div>
+
+<!-- BOTTOM NAV -->
+<div class="bottom-nav">
+  <div class="nav-item">Home</div>
+  <div class="nav-item active">Flights</div>
+  <div class="nav-item">History</div>
+</div>
+
+</body>
+</html>
